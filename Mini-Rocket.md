@@ -24,10 +24,4 @@ A variety of commercial off the shelf breakout sensors were utilized in order to
 - RFM95W LoRa Radio Transceiver Breakout (Adafruit)
 - DMC 809 Servo Motors (RobotShop)
 
-## Teensy 4.1 Development Board
-## KX134 Breakout
-## BNO055 IMU Breakout
-## BMI088 IMU Breakout
-## MS5611 Barometer Breakout
-
 # Software
