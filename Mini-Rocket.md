@@ -18,10 +18,10 @@ A variety of commercial off the shelf breakout sensors were utilized in order to
 - BNO055 IMU Breakout (Adafruit)
 - BMI088 IMU Breakout (Mouser)
 - MS5611 Barometer Breakout (Smart Prototyping)
-- BMP 280 Barometer(Adafruit)
-- 32kByte FRAM Breakout (Adafruit)
-- Max31855 Thermocouple Breakout (Adafruit)
-- RFM95W LoRa Radio Transceiver Breakout (Adafruit)
-- DMC 809 Servo Motors (RobotShop)
+- [BMP280 Barometer (Adafruit)](https://www.adafruit.com/product/2651)
+- [32kByte FRAM Breakout (Adafruit)](https://www.adafruit.com/product/1895)
+- [MAX31855 Thermocouple Breakout (Adafruit)](https://www.adafruit.com/product/269)
+- [RFM95W LoRa Radio Transceiver Breakout (Adafruit)](https://www.adafruit.com/product/3072)
+- [DMC809 Servo Motors (RobotShop)](https://ca.robotshop.com/products/kpower-digital-metal-gear-9g-coreless-rc-servo-dmc809)
 
 # Software
