@@ -1,5 +1,6 @@
 This is where we will store all information pertaining to the hardware for our CAN-based large rocket.
 
+[Requirements](https://docs.google.com/spreadsheets/d/1K5HJlQX3mldfsBhKfwa7eAYXL7gG3qT6fcvyFGiXAcY/edit?usp=sharing)
 [Final Design Report](https://docs.google.com/document/d/1iqOAzzNyu1SJB5U6u_5ISWOUwHfgYDO922pDpi75VUk/edit?usp=sharing)
 
 # Hardware Design
