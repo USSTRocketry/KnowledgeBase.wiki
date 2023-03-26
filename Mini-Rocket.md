@@ -2,7 +2,11 @@
 
 PCB Design was done in Eagle. 
 - Version 1 (Engineering Model): Used for a proof of concept, worked exactly as expected
-- Version 2: (Flight Model): Added a couple of more breakout boards (thermocouple, FRAM), improved power trace reliability, added a gap in the middle to meet aerostructure's design requirements 
+  * EAGLE FILES
+  * BOM
+- Version 2: (Flight Model): Added a couple of more breakout boards (thermocouple, FRAM), improved power trace reliability, added a gap in the middle to meet aerostructure's design requirements
+  * EAGLE FILES
+  * BOM
 
 ![Version 1](https://i.ibb.co/DV2kSxf/minipcbv1.png) ![Version 2](https://i.ibb.co/3p0Xb8Z/minipcbv2.png)
 
