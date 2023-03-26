@@ -1,1 +1,2 @@
-# Mini Rocket Design
+# Hardware
+## Software
