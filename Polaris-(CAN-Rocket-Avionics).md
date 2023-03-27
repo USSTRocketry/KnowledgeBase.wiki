@@ -6,7 +6,13 @@ This is where we will store all information pertaining to the hardware for our C
 
 # Hardware Design
 
-The boards all interface with CAN using the MCP2562 transceiver chip.
+The boards all include the following similar parts for to aid in quick design and to increase modularity:
+* MCP2562 transceiver chip to interface with CAN bus
+* STM32 microcontrollers (F103 variant at this point but this could change in the future)
+* Capacitors, resistors, and LED's of the same physical size
+
+The general restock BOM can be found here: TO BE COMPLETED
+
 
 The CAN-Based system consists of the following SRAD printed circuit boards:
 1. Flight Computer Board
