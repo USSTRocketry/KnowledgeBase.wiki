@@ -1,1 +1,0 @@
-This is where we will store all information pertaining to the avionics for our upcoming hybrid design. Stay tuned until this page gets updated!
