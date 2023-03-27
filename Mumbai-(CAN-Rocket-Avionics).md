@@ -1,4 +1,4 @@
-This is where we will store all information pertaining to the hardware for our CAN-based rocket for competition.
+Project Mumbai is our CAN-based rocket avionics PCB stack for competition.
 
 [Requirements](https://docs.google.com/spreadsheets/d/1K5HJlQX3mldfsBhKfwa7eAYXL7gG3qT6fcvyFGiXAcY/edit?usp=sharing)
 
@@ -6,13 +6,12 @@ This is where we will store all information pertaining to the hardware for our C
 
 # Hardware Design
 
-The boards all include the following similar parts for to aid in quick design and to increase modularity:
+The boards all include similar parts to aid in quick design and to increase modularity:
 * MCP2562 transceiver chip to interface with CAN bus
 * STM32 microcontrollers (F103 variant at this point but this could change in the future)
 * Capacitors, resistors, and LED's of the same physical size
 
 The general restock BOM can be found here: TO BE COMPLETED
-
 
 The CAN-Based system consists of the following SRAD printed circuit boards:
 1. Flight Computer Board
@@ -25,9 +24,12 @@ The CAN-Based system consists of the following SRAD printed circuit boards:
 8. Temperature Array Board 
 9. Sensor Board
 
+The Hybrid rocket will add the following boards to the CAN-Based system: TO BE COMPLETED
+1. 
+
 The system also features the following COTS boards for redundancy:
-1. EasyMini Flight Computer
-2. BigRedBee GPS Transmitter
+1. [EasyMini Flight Computer](https://www.apogeerockets.com/Electronics-Payloads/Dual-Deployment/EasyMini)
+2. [BigRedBee GPS Transmitter](https://shop.bigredbee.com/collections/vhf-uhf-transmitters/products/70cm-100mw-gps-aprs-transmitter)
 3. North Star Systems Payload Board
 
 ## Flight Computer Board
@@ -37,6 +39,8 @@ The system also features the following COTS boards for redundancy:
 ## Data Logger Board
 
 ## LoRa Radio Board
+
+Our first
 
 ## Power Distribution Board
 ![Power Distribution Board](https://i.ibb.co/gPMfbV6/PDB.png)
