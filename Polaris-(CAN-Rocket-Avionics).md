@@ -29,9 +29,13 @@ The CAN-Based system consists of the following printed circuit boards:
 
 ## Power Distribution Board
 ![Power Distribution Board](https://i.ibb.co/gPMfbV6/PDB.png)
+* BOM
+* KiCad Files
 
 ## GPS Board
 ![GPS Board](https://i.ibb.co/qR03y7S/GPS.png)
+* BOM
+* KiCad Files
 
 ## Temperature Array Board
 
