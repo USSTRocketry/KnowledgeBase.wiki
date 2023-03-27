@@ -4,4 +4,5 @@ This is where we will store all information pertaining to Avionics for any membe
 
 Learn about the progression of our past/current designs here:
 * Mini Rocket
-* Polaris 
+* Polaris (CAN-Based Rocket Avionics)
+* Hybrid Rocket Avionics
