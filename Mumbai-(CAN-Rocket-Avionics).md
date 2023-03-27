@@ -25,7 +25,9 @@ The CAN-Based system consists of the following SRAD printed circuit boards:
 9. Sensor Board
 
 The Hybrid rocket will add the following boards to the CAN-Based system: TO BE COMPLETED
-1. 
+1. Vent Board
+2. Injector Board
+3. ????????
 
 The system also features the following COTS boards for redundancy:
 1. [EasyMini Flight Computer](https://www.apogeerockets.com/Electronics-Payloads/Dual-Deployment/EasyMini)
@@ -34,13 +36,19 @@ The system also features the following COTS boards for redundancy:
 
 ## Flight Computer Board
 
+The flight computer board is the brains of the system. It takes in data and makes flight critical decisions like when to deploy the parachute.
+
 ## Recovery Board
+
+The recovery board will include a modular deployment system. This consists of being able to easily switch between a burn wire, pyrotechnic, or CO2 canister type of deployment system.
 
 ## Data Logger Board
 
+Our data logger board will feature an micro-sd card for quickly gathering data when troubleshooting and be capable of storing 100x more data to FRAM than our mini rocket board allowing for a reliable storage method in flight.
+
 ## LoRa Radio Board
 
-Our first
+Our first revision of our radio board will consist of an RFM96W LoRa Chip. It will be able to take data from CAN-Bus, interpret what data to send over radio, and send that data over 10 km.
 
 ## Power Distribution Board
 ![Power Distribution Board](https://i.ibb.co/gPMfbV6/PDB.png)
@@ -59,3 +67,4 @@ Preliminary design has been completed, basing off designs from Andoya Space (see
 
 ## Sensor Board
 
+The sensor board contains 100+ payload sensors for the rocket.
