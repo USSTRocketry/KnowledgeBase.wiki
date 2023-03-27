@@ -8,7 +8,7 @@ This is where we will store all information pertaining to the hardware for our C
 
 The boards all interface with CAN using the MCP2562 transceiver chip.
 
-The CAN-Based system consists of the following printed circuit boards:
+The CAN-Based system consists of the following SRAD printed circuit boards:
 1. Flight Computer Board
 2. Recovery Board
 3. Data Logger Board
@@ -18,6 +18,11 @@ The CAN-Based system consists of the following printed circuit boards:
 7. GPS Board
 8. Temperature Array Board 
 9. Sensor Board
+
+The system also features the following COTS boards for redundancy:
+1. EasyMini Flight Computer
+2. BigRedBee GPS Transmitter
+3. North Star Systems Payload Board
 
 ## Flight Computer Board
 
