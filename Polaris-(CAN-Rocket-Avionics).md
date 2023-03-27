@@ -39,5 +39,8 @@ The CAN-Based system consists of the following printed circuit boards:
 
 ## Temperature Array Board
 
+Preliminary design has been completed, basing off designs from Andoya Space (see below)
+![Temperature Array](https://i.ibb.co/743LsK3/Temp-Array.png)
+
 ## Sensor Board
 
