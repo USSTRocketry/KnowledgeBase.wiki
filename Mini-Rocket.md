@@ -14,10 +14,10 @@ PCB Design was done in Eagle.
 
 A variety of commercial off the shelf breakout sensors were utilized in order to develop and test a feasible design as fast as possible. The design tested the following breakout boards:
 - Teensy 4.1 Development Board (PJRC)
-- KX134 Breakout (SparkFun)
+- [KX134 Breakout (SparkFun)](https://www.sparkfun.com/products/17589)
 - BNO055 IMU Breakout (Adafruit)
-- BMI088 IMU Breakout (Mouser)
-- MS5611 Barometer Breakout (Smart Prototyping)
+- [BMI088 IMU Breakout (Mouser)](https://www.mouser.ca/ProductDetail/Bosch-Sensortec/BMI088-Shuttle-Board-3.0?qs=Wj%2FVkw3K%252BMBozz8qiLXb4A%3D%3D)
+- [MS5611 Breakout (Smart Prototyping)](https://www.smart-prototyping.com/MS5611-Air-Pressure-Sensor-Breakout-Board-SPI-or-I2C)
 - [BMP280 Barometer (Adafruit)](https://www.adafruit.com/product/2651)
 - [32kByte FRAM Breakout (Adafruit)](https://www.adafruit.com/product/1895)
 - [MAX31855 Thermocouple Breakout (Adafruit)](https://www.adafruit.com/product/269)
