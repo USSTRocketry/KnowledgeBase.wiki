@@ -32,7 +32,7 @@ The Hybrid rocket will add the following boards to the CAN-Based system: TO BE C
 The system also features the following COTS boards for redundancy:
 1. [EasyMini Flight Computer](https://www.apogeerockets.com/Electronics-Payloads/Dual-Deployment/EasyMini)
 2. [BigRedBee GPS Transmitter](https://shop.bigredbee.com/collections/vhf-uhf-transmitters/products/70cm-100mw-gps-aprs-transmitter)
-3. North Star Systems Payload Board
+3. [North Star Systems Payload](https://portal.northstarsystems.ca/login)
 
 ## Flight Computer Board
 
