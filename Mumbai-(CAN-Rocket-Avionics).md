@@ -34,10 +34,7 @@ The system also features the following COTS boards for redundancy:
 2. [BigRedBee GPS Transmitter](https://shop.bigredbee.com/collections/vhf-uhf-transmitters/products/70cm-100mw-gps-aprs-transmitter)
 3. North Star Systems Payload Board
 
-STATUS PROGRESSION OF BOARDS: NO PROGRESS -> REQUIREMENTS -> PAPER DESIGN -> SCHEMATIC DESIGN -> PCB LAYOUT -> OREDERING -> INITIAL TESTING -> DESIGN UPDATES -> TESTING -> COMPLETE
-
 ## Flight Computer Board
-Status: 
 
 The flight computer board is the brains of the system. It takes in data and makes flight critical decisions like when to deploy the parachute.
 
