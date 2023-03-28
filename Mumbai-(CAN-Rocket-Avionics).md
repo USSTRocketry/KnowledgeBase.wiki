@@ -57,7 +57,7 @@ Our first revision of our radio board will consist of an RFM96W LoRa Chip. It wi
 
 ## GPS Board
 ![GPS Board](https://i.ibb.co/qR03y7S/GPS.png)
-* BOM
+* [BOM](https://www.digikey.ca/en/mylists/list/NHKZ8OHQPW)
 * KiCad Files
 
 ## Temperature Array Board
