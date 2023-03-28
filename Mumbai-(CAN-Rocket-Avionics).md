@@ -53,12 +53,12 @@ Our first revision of our radio board will consist of an RFM96W LoRa Chip. It wi
 ## Power Distribution Board
 ![Power Distribution Board](https://i.ibb.co/gPMfbV6/PDB.png)
 * [BOM](https://www.digikey.ca/en/mylists/list/L5ATW990T0)
-* KiCad Files
+* [KiCad Files](https://github.com/USSTR-Avionics/Mumbai/tree/master/Power%20Distribution%20Board)
 
 ## GPS Board
 ![GPS Board](https://i.ibb.co/qR03y7S/GPS.png)
 * [BOM](https://www.digikey.ca/en/mylists/list/NHKZ8OHQPW)
-* KiCad Files
+* [KiCad Files](https://github.com/USSTR-Avionics/Mumbai/tree/master/GPS%20Board)
 
 ## Temperature Array Board
 
