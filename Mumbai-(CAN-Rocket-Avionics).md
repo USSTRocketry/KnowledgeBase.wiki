@@ -18,7 +18,7 @@ The CAN-Based system consists of the following SRAD printed circuit boards:
 2. [Recovery Board](https://github.com/USSTR-Avionics/KnowledgeBase/wiki/Mumbai-(CAN-Rocket-Avionics)#recovery-board)
 3. [Data Logger Board](https://github.com/USSTR-Avionics/KnowledgeBase/wiki/Mumbai-(CAN-Rocket-Avionics)#data-logger-board)
 4. [LoRa Radio Board](https://github.com/USSTR-Avionics/KnowledgeBase/wiki/Mumbai-(CAN-Rocket-Avionics)#lora-radio-board)
-5. Power Distribution Board
+5. [Power Distribution Board](https://github.com/USSTR-Avionics/KnowledgeBase/wiki/Mumbai-(CAN-Rocket-Avionics)#power-distribution-board)
 6. Battery Board
 7. GPS Board
 8. Temperature Array Board 
