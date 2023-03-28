@@ -52,7 +52,7 @@ Our first revision of our radio board will consist of an RFM96W LoRa Chip. It wi
 
 ## Power Distribution Board
 ![Power Distribution Board](https://i.ibb.co/gPMfbV6/PDB.png)
-* BOM
+* [BOM](https://www.digikey.ca/en/mylists/list/L5ATW990T0)
 * KiCad Files
 
 ## GPS Board
