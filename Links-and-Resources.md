@@ -1,0 +1,1 @@
+[Engineering a Hybrid Rocket Avionics System](https://www.hyrumwright.org/papers/avionics.pdf)
