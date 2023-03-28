@@ -15,7 +15,7 @@ The general restock BOM can be found here: TO BE COMPLETED
 
 The CAN-Based system consists of the following SRAD printed circuit boards:
 1. [Flight Computer Board](https://github.com/USSTR-Avionics/KnowledgeBase/wiki/Mumbai-(CAN-Rocket-Avionics)#flight-computer-board)
-2. Recovery Board
+2. [Recovery Board](https://github.com/USSTR-Avionics/KnowledgeBase/wiki/Mumbai-(CAN-Rocket-Avionics)#recovery-board)
 3. Data Logger Board
 4. LoRa Radio Board
 5. Power Distribution Board
