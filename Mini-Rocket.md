@@ -13,15 +13,17 @@ PCB Design was done in Eagle.
 # Sensors
 
 A variety of commercial off the shelf breakout sensors were utilized in order to develop and test a feasible design as fast as possible. The design tested the following breakout boards:
-- Teensy 4.1 Development Board (PJRC)
+- [Teensy 4.1 Development Board (PJRC)](https://www.pjrc.com/store/teensy41.html)
 - [KX134 Breakout (SparkFun)](https://www.sparkfun.com/products/17589)
-- BNO055 IMU Breakout (Adafruit)
-- [BMI088 IMU Breakout (Mouser)](https://www.mouser.ca/ProductDetail/Bosch-Sensortec/BMI088-Shuttle-Board-3.0?qs=Wj%2FVkw3K%252BMBozz8qiLXb4A%3D%3D)
-- [MS5611 Breakout (Smart Prototyping)](https://www.smart-prototyping.com/MS5611-Air-Pressure-Sensor-Breakout-Board-SPI-or-I2C)
+- \* [BNO055 IMU Breakout (Adafruit)](https://www.adafruit.com/product/2472)
+- \* [BMI088 IMU Breakout (Mouser)](https://www.mouser.ca/ProductDetail/Bosch-Sensortec/BMI088-Shuttle-Board-3.0?qs=Wj%2FVkw3K%252BMBozz8qiLXb4A%3D%3D)
+- \* [MS5611 Breakout (Smart Prototyping)](https://www.smart-prototyping.com/MS5611-Air-Pressure-Sensor-Breakout-Board-SPI-or-I2C)
 - [BMP280 Barometer (Adafruit)](https://www.adafruit.com/product/2651)
 - [32kByte FRAM Breakout (Adafruit)](https://www.adafruit.com/product/1895)
 - [MAX31855 Thermocouple Breakout (Adafruit)](https://www.adafruit.com/product/269)
 - [RFM95W LoRa Radio Transceiver Breakout (Adafruit)](https://www.adafruit.com/product/3072)
-- [DMC809 Servo Motors (RobotShop)](https://ca.robotshop.com/products/kpower-digital-metal-gear-9g-coreless-rc-servo-dmc809)
+- \* [DMC809 Servo Motors (RobotShop)](https://ca.robotshop.com/products/kpower-digital-metal-gear-9g-coreless-rc-servo-dmc809)
+
+\* : Not used in final design
 
 # Software
