@@ -5,8 +5,7 @@ PCB Design was done in Eagle.
   * [PCB Files](https://github.com/USSTR-Avionics/MiniRockets/tree/master/Hardware/Mini_Rocket_V1)
   * BOM
 - Version 2: (Flight Model): Added a couple of more breakout boards (thermocouple, FRAM), improved power trace reliability, added a gap in the middle to meet aerostructure's design requirements
-  * [PCB Files](https://github.com/USSTR-Avionics/MiniRockets/tree/master/Hardware/Mini_Rocket_V1)
-  * BOM
+  * [PCB Files](https://github.com/USSTR-Avionics/MiniRockets/tree/master/Hardware/Mini_Rocket_V2)
 
 ![Version 1](https://i.ibb.co/DV2kSxf/minipcbv1.png) ![Version 2](https://i.ibb.co/3p0Xb8Z/minipcbv2.png)
 
