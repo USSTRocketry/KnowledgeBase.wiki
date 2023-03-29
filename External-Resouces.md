@@ -77,5 +77,4 @@ Adhyan's Links:
 
 * [Why we don't use classes or Object Oriented Programming quotes edition](https://www.yegor256.com/2016/08/15/what-is-wrong-object-oriented-programming.html)  
 
-
-
+* [UWaterloo Git Tutorial](https://docs.google.com/presentation/d/1vMUGBuZQcHzHpVb3F3hgWkDZzlqzv2A_cbRIj7DbaUA/edit#slide=id.p)
