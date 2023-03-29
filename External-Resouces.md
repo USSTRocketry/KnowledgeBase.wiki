@@ -47,7 +47,7 @@ Adhyan's Links:
 
 * [Pointer Arithmetic](https://www.youtube.com/watch?v=q24-QTbKQS8)  
 
-* [Python introduction part 1](https://www.youtube.com/watch?v=nykOeWgQcHM&list=PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNAhttps://www.youtube.com/watch?* v=nykOeWgQcHM&list=PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA)  
+* [Python introduction part 1](https://www.youtube.com/watch?v=nykOeWgQcHM&list=PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNAhttps://www.youtube.com/watch?*v=nykOeWgQcHM&list=PLUl4u3cNGP63WbdFxL8giv4yhgdMGaZNA)  
 
 * [Python introduction part 2](https://www.youtube.com/watch?v=C1lhuz6pZC0&list=PLUl4u3cNGP619EG1wp0kT-7rDE_Az5TNd)  
 
