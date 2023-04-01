@@ -1,3 +1,9 @@
+NOTE: 
+
+Project Proposals must be completed before any new project is approved. A new project is any work somewhat outside the scope of any old project. Project Proposals need to be approved before any design work begins on a project. 
+
+Request For Comments (RFC): Are not mandatory but can be used to get feedback on solutions for current designs within a project.
+
 # Project Proposals
 
 ## Background and Motivation
@@ -14,8 +20,15 @@ A project will not be considered complete without documentation. Describe what t
 
 ## Deliverables Timeline
 
-Provide a detailed timeline with concrete deadlines. Having deadlines to work towards helps drive projects forward.
+Provide a detailed timeline with concrete deadlines (add a lot of margin into those timelines). Determine development milestones and tests that will be conducted to determine if the milestone is complete. Include dates for when parts of required documentation should be written by.
 
+## Cost Analysis
+
+How much time and money will this project need? Give a detailed breakdown.
+
+## Integration Concerns and Stakeholders 
+
+What dependencies does this project have on other projects/systems? What people need to be involved?
 
 # Request For Comments (RFC)
 
