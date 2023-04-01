@@ -21,8 +21,9 @@ The CAN-Based system consists of the following SRAD printed circuit boards:
 5. [Power Distribution Board](https://github.com/USSTR-Avionics/KnowledgeBase/wiki/Mumbai-(CAN-Rocket-Avionics)#power-distribution-board)
 6. Battery Board
 7. [GPS Board](https://github.com/USSTR-Avionics/KnowledgeBase/wiki/Mumbai-(CAN-Rocket-Avionics)#gps-board)
-8. Temperature Array Board 
-9. Sensor Board
+8. Sensor Card 1: Critical Sensors
+9. Sensor Card 2: Non-Critical Sensors
+10. Sensor Card 3: Temperature Array Board 
 
 The Hybrid rocket will add the following boards to the CAN-Based system: TO BE COMPLETED
 1. Vent Board
@@ -60,7 +61,11 @@ Our first revision of our radio board will consist of an RFM96W LoRa Chip. It wi
 * [BOM](https://www.digikey.ca/en/mylists/list/NHKZ8OHQPW)
 * [KiCad Files](https://github.com/USSTR-Avionics/Mumbai/tree/master/GPS%20Board)
 
-## Temperature Array Board
+## Critical Sensors (Sensor Card 1)
+
+## Non-Critical Sensors (Sensor Card 2)
+
+## Temperature Array Board (Sensor Card 2)
 
 Preliminary design has been completed, basing off designs from Andoya Space (see below)
 ![Temperature Array](https://i.ibb.co/743LsK3/Temp-Array.png)
