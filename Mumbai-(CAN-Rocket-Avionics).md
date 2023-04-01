@@ -65,11 +65,9 @@ Our first revision of our radio board will consist of an RFM96W LoRa Chip. It wi
 
 ## Non-Critical Sensors (Sensor Card 2)
 
+The sensor board contains 100+ payload sensors for the rocket.
+
 ## Temperature Array Board (Sensor Card 2)
 
 Preliminary design has been completed, basing off designs from Andoya Space (see below)
 ![Temperature Array](https://i.ibb.co/743LsK3/Temp-Array.png)
-
-## Sensor Board
-
-The sensor board contains 100+ payload sensors for the rocket.
