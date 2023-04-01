@@ -1,3 +1,22 @@
+# Project Proposals
+
+## Background and Motivation
+
+Why is this valuable to work on?
+
+## Description, Requirements and Scope
+
+Describe broadly what is being designed/built for the project (reminder: no solutions to the design). Define preliminary requirements that the design must meet. Discuss what is in the scope of the project and what is not.
+
+## Required Documentation
+
+A project will not be considered complete without documentation. Describe what types of documentation are applicable to the project that will need to be written.
+
+## Deliverables Timeline
+
+Provide a detailed timeline with concrete deadlines. Having deadlines to work towards helps drive projects forward.
+
+
 # Request For Comments (RFC)
 
 ## Title
