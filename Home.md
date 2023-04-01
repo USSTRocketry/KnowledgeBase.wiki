@@ -2,7 +2,7 @@ Welcome to the knowledge base for Avionics!
 
 Avionics current overall goal is to design a modular and adaptable avionics system for a hybrid rocket that can eventually be modified to be used in a rocket that will reach the edge of space
 * Our current attempt at this is Project Mumbai (Microcontrollers Using Modular Boards & Adaptable Interfaces)
-* Project Mumbai currently consists of 10 modular SRAD boards connected all connected to CAN BUS.
+* Project Mumbai currently consists of 10 modular boards connected all connected to CAN BUS.
 
 Avionics current organizational goals are the following:
 1. Allow students to work on whatever projects they are interested in that will benefit the overall goal of avionics
